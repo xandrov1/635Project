@@ -1,0 +1,68 @@
+{
+  "episode_seconds": 20.0,
+  "settings": {
+    "0.05": {
+      "pump_gain": 1.0,
+      "switch_angle_deg": 15.0,
+      "q_scale": 0.3,
+      "tuning_success_rate": 0.07692307692307693,
+      "tuning_mean_settling_time": 0.0
+    },
+    "0.1": {
+      "pump_gain": 5.0,
+      "switch_angle_deg": 30.0,
+      "q_scale": 0.3,
+      "tuning_success_rate": 1.0,
+      "tuning_mean_settling_time": 4.577692307692308
+    },
+    "0.2": {
+      "pump_gain": 20.0,
+      "switch_angle_deg": 15.0,
+      "q_scale": 0.3,
+      "tuning_success_rate": 1.0,
+      "tuning_mean_settling_time": 2.6315384615384616
+    },
+    "0.4": {
+      "pump_gain": 10.0,
+      "switch_angle_deg": 30.0,
+      "q_scale": 0.3,
+      "tuning_success_rate": 1.0,
+      "tuning_mean_settling_time": 1.6646153846153848
+    },
+    "0.6": {
+      "pump_gain": 20.0,
+      "switch_angle_deg": 30.0,
+      "q_scale": 3.0,
+      "tuning_success_rate": 1.0,
+      "tuning_mean_settling_time": 1.3146153846153847
+    },
+    "0.8": {
+      "pump_gain": 10.0,
+      "switch_angle_deg": 30.0,
+      "q_scale": 3.0,
+      "tuning_success_rate": 1.0,
+      "tuning_mean_settling_time": 1.2246153846153847
+    },
+    "1.0": {
+      "pump_gain": 10.0,
+      "switch_angle_deg": 30.0,
+      "q_scale": 3.0,
+      "tuning_success_rate": 1.0,
+      "tuning_mean_settling_time": 1.3053846153846154
+    },
+    "1.5": {
+      "pump_gain": 10.0,
+      "switch_angle_deg": 30.0,
+      "q_scale": 3.0,
+      "tuning_success_rate": 1.0,
+      "tuning_mean_settling_time": 0.8523076923076924
+    },
+    "2.0": {
+      "pump_gain": 20.0,
+      "switch_angle_deg": 30.0,
+      "q_scale": 1.0,
+      "tuning_success_rate": 1.0,
+      "tuning_mean_settling_time": 0.803076923076923
+    }
+  }
+}
