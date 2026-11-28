@@ -17,3 +17,4 @@ Thumbs.db
 
 # Result archives
 *.tar.gz
+venv/
